@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,11 +12,13 @@
   <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <!-- Header: Top Left Corner Logo + Brand Text Immediately Right -->
+
+  <!-- Header -->
   <header class="navbar">
     <div class="nav-top-left">
       <a href="#" class="brand-link" title="TS Digital Service">
-        <img src="logo.png" alt="TS Digital Service Logo" class="top-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <img src="logo.png" alt="TS Digital Service Logo" class="top-logo"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
         <span class="logo-fallback" style="display: none;">TS</span>
         <div class="brand-title">
           <span class="brand-name">TS Digital Service</span>
@@ -25,36 +28,45 @@
     </div>
   </header>
 
-  <!-- Hero & Search Section -->
+  <!-- Hero & Search -->
   <section class="hero">
     <div class="container">
       <span class="pill-badge">Unified Digital Portal</span>
       <h1>Welcome to <span class="highlight">TS Digital Service</span></h1>
       <p class="subtitle">
-        Quick access to live weather tracking, scientific calculations, and student portal services.
+        Quick access to live weather tracking, scientific calculations,
+        online coding, and student portal services.
       </p>
 
-      <!-- Compact Search Filter -->
       <div class="search-box">
-        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <svg class="search-icon" width="16" height="16"
+          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <circle cx="11" cy="11" r="8"></circle>
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
-        <input type="text" id="service-search" placeholder="Filter services (Weather, Calculator, StudentHub)..." />
+        <input
+          type="text"
+          id="service-search"
+          placeholder="Filter services (Weather, Calculator, Compiler, StudentHub)..."
+        />
       </div>
     </div>
   </section>
 
-  <!-- Compact Service Buttons Section -->
+  <!-- Services -->
   <main class="container services-section">
     <div class="section-header">
       <h2>Quick Services</h2>
-      <span id="service-count" class="count-badge">3 available</span>
+      <span id="service-count" class="count-badge">4 available</span>
     </div>
 
     <div class="services-grid" id="services-grid">
+
       <!-- Service 1: Live Weather -->
-      <a href="https://smart-weather-tau.vercel.app/" target="_blank" rel="noopener noreferrer" class="service-btn" data-keywords="live weather forecast climate temperature gps siddhu">
+      <a href="https://smart-weather-tau.vercel.app/"
+        target="_blank" rel="noopener noreferrer"
+        class="service-btn"
+        data-keywords="live weather forecast climate temperature gps siddhu">
         <div class="btn-icon weather-bg">🌤️</div>
         <div class="btn-info">
           <div class="btn-title-row">
@@ -67,7 +79,10 @@
       </a>
 
       <!-- Service 2: Calculator Pro -->
-      <a href="https://calculatorproject-psi.vercel.app/" target="_blank" rel="noopener noreferrer" class="service-btn" data-keywords="calculator pro math scientific trig history">
+      <a href="https://calculator-two-sandy-72.vercel.app/"
+        target="_blank" rel="noopener noreferrer"
+        class="service-btn"
+        data-keywords="calculator pro math scientific trig history">
         <div class="btn-icon calc-bg">∑</div>
         <div class="btn-info">
           <div class="btn-title-row">
@@ -79,8 +94,27 @@
         <span class="btn-arrow">↗</span>
       </a>
 
-      <!-- Service 3: StudentHub AP -->
-      <a href="https://student-hub-psi-self.vercel.app/" target="_blank" rel="noopener noreferrer" class="service-btn" data-keywords="student hub students ap exams results scholarships bus pass">
+      <!-- Service 3: Easy Compiler -->
+      <a href="https://easy-compiler.onrender.com/"
+        target="_blank" rel="noopener noreferrer"
+        class="service-btn"
+        data-keywords="easy compiler online code editor programming python c c++ java coding">
+        <div class="btn-icon compiler-bg">💻</div>
+        <div class="btn-info">
+          <div class="btn-title-row">
+            <h3>Easy Compiler</h3>
+            <span class="live-dot" title="Online"></span>
+          </div>
+          <p>Write, run & test code online</p>
+        </div>
+        <span class="btn-arrow">↗</span>
+      </a>
+
+      <!-- Service 4: StudentHub AP -->
+      <a href="https://student-hub-psi-self.vercel.app/"
+        target="_blank" rel="noopener noreferrer"
+        class="service-btn"
+        data-keywords="student hub students ap exams results scholarships bus pass">
         <div class="btn-icon student-bg">🎓</div>
         <div class="btn-info">
           <div class="btn-title-row">
@@ -91,6 +125,7 @@
         </div>
         <span class="btn-arrow">↗</span>
       </a>
+
     </div>
 
     <!-- Empty Search State -->
@@ -102,8 +137,14 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container footer-content">
-      <p class="footer-left"><strong>TS Digital Service</strong> &bull; All essential utilities in one place.</p>
-      <p class="footer-right">Developed by <strong>Thallam Siddhu</strong> &copy; <span id="year"></span></p>
+      <p class="footer-left">
+        <strong>TS Digital Service</strong> &bull;
+        All essential utilities in one place.
+      </p>
+      <p class="footer-right">
+        Developed by <strong>Thallam Siddhu</strong> &copy;
+        <span id="year"></span>
+      </p>
     </div>
   </footer>
 
